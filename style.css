@@ -24,6 +24,16 @@ li {
   /* width: fit-content; */
 }
 
+.container {
+  padding: 4rem 0;
+}
+
+.row {
+  padding: 0 24px;
+  width: 100%;
+  max-width: 1500px;
+}
+
 /* Nav */
 nav {
   position: fixed;
@@ -299,3 +309,32 @@ body::before {
 .gallery-item:hover {
   scale: 0.9;
 }
+
+/* STATS */
+.stat-container {
+  position: relative;
+  height: 600px;
+}
+
+.stat-box-1,
+.stat-box-2,
+.stat-box-3 {
+  position: absolute;
+}
+
+.stat-box-2 {
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.stat-box-3 {
+  bottom: 0;
+  right: 0;
+}
+
+.stat {
+  font-size: 100px;
+}
+
+/* STATS */
