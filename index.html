@@ -1,693 +1,202 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
-  <title>Voice of Achilles</title>
-</head>
-<body>
-  <header>
-    <nav>
-      <a href="#home" id="logo">
-        <figure class="achilles-wrapper">
-          <img src="assets/achilles-helmet.svg" class="achilles-icon" alt="achilles helmet icon">
-        </figure>
-      </a>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+    <title>Voice of Achilles</title>
+  </head>
+  <body></body>
+</html>
+<header>
+  <nav>
+    <a href="#">
+      <figure class="logo-wrapper">
+        <svg
+          width="21"
+          height="27"
+          viewBox="0 0 21 27"
+          fill="currentColor"
+          xmlns="http://www.w3.org/2000/svg"
+          class="logo">
+          <path
+            d="M9.49889 9.55861L9.31264 9.69451L8.89357 9.87572L8.19512 10.374L7.40355 11.1442L6.89135 11.8237L6.84479 11.9596L6.61197 12.2767L6.51885 12.5485L6.42572 12.6391L6.37916 12.8657L6.14634 13.364L6.09978 13.6811L6.00665 13.817V13.9982L5.91353 14.27V14.6777L5.86696 14.723V16.1727L5.91353 16.218L5.96009 16.9428L6.09978 17.3053L6.14634 17.6677L6.1929 17.713H6.33259L6.7051 17.5318L7.54324 17.2599L7.68293 17.3053L7.03104 17.713L6.89135 17.7583L6.61197 17.9848L6.14634 18.2113V18.9361L6.09978 18.9814V19.2985L5.96009 19.6157V19.7516L5.86696 20.0234L5.68071 20.3405L5.63415 20.5217L5.35477 20.8841L5.21508 21.1559L4.98226 21.4277L4.4235 21.9714H4.37694L4.09756 22.2432L3.91131 22.3338V22.3791H5.35477L5.40133 22.3338H5.8204L6.05322 22.2432H6.33259L6.37916 22.1979L7.03104 22.1073L7.17073 22.0167L7.45011 21.9714L7.82262 21.7902L8.14856 21.6995L8.61419 21.3824L8.75388 21.3371L9.03326 21.1106H8.80044L8.75388 21.1559H8.102L8.05543 21.2012L7.49667 21.2465L7.45011 21.2918H7.26386L6.98448 21.3824H6.75166L6.37916 21.5183H6.1929L6.14634 21.5636L5.8204 21.6089L5.54102 21.7448L5.12195 21.8355L4.98226 21.9261L4.84257 21.8808L4.98226 21.7448L5.40133 21.5636L5.49446 21.473L5.86696 21.2918H5.96009L6.05322 21.2012L6.47228 21.0653H6.61197L6.75166 20.9747H6.89135L7.12417 20.8841H7.35698L7.40355 20.8388H7.63636L7.91574 20.7482H8.28825L8.33481 20.7029H9.45233L9.54545 20.6123L9.91796 19.7969V19.6157L10.0111 19.3891V18.9361L10.0576 18.8908L10.4302 19.3438L10.6164 19.8422V20.7935L10.5698 20.8388V21.02L10.5233 21.0653V21.2012L10.4302 21.2918L10.3836 21.5183L10.1042 22.0167L10.9889 22.7868L11.408 23.0586L11.8271 23.421L11.9667 23.4663L12.7583 24.0553L13.0377 24.1912L13.3171 24.4177L13.6896 24.5989L13.8293 24.7348L13.969 24.7801L14.2018 24.9613L14.9002 25.3237L15.2262 25.5502L15.459 25.6408L15.5521 25.7314H15.6452L15.9246 25.9126L16.3437 26.0938L16.4368 26.1844L18.1596 26.9999V26.7734L18.1131 26.7281V25.7314L18.0665 25.6861V24.7348L18.02 24.6895V23.8287L17.9734 23.7834V22.8321L17.9268 22.7868V22.4697L17.8803 22.4244L17.8337 20.7482L17.7871 20.7029V19.8422L17.7406 19.7969L17.694 18.8908L17.6474 18.8002L17.5078 18.7549L17.4146 18.6643L17.1353 18.5737L17.0421 18.4831L15.9712 17.9395L15.878 17.8489L15.5987 17.7583L14.9468 17.3506L14.8537 16.7616L14.7605 16.5351L14.714 15.9462L14.7605 15.9009L14.9002 15.9915L15.4124 16.1274L15.5055 16.218H15.6452L15.9246 16.3086L16.0177 16.3992H16.1574L16.5765 16.5351L16.7162 16.6257L17.2284 16.7616L17.5078 16.8975L17.7871 16.9428L18.02 17.0787L18.2993 17.124L18.5322 17.2599L18.765 17.3053L18.9047 17.4412L18.8115 17.6224L18.7184 18.3472L18.5787 18.7549L18.4856 19.525L18.3925 19.7969L18.439 19.8875L19.1375 20.3405L19.7428 20.8388L19.7894 20.7935L19.8359 19.7516L19.8825 19.7063V19.3438L19.9756 19.1173V18.8002L20.0222 18.7549V18.3925L20.0687 18.3472L20.1153 17.7583L20.0687 17.713L19.9756 16.8522L19.8825 16.6257L19.7428 15.5385L19.6497 15.3573L19.5565 14.5418L19.51 14.4965V14.3153L19.4634 14.27L19.4169 13.9076L19.3703 13.8623L19.3237 13.3187L19.2772 13.2734L19.2306 12.911L19.184 12.8657L19.1375 12.322L19.0909 12.2767V12.0502L18.9978 11.869L18.9512 11.4613L18.3459 12.0502L17.7406 12.5485L17.4146 12.7297L16.9956 13.0922L15.2727 14.1341L14.6208 14.4512H14.5277L14.4346 14.5418L14.2483 14.5871L13.8758 14.8136L13.643 14.8589L13.4568 14.9948L13.2239 15.0402L12.9911 15.1761L11.8736 15.5385L11.7339 15.6291L11.4545 15.7197H11.3149L11.1752 15.8103L10.8492 15.8556L10.663 15.9462H10.4767L10.4302 15.9009L10.4767 15.8556L10.663 15.8103L10.9889 15.6291H11.082L11.408 15.4479H11.5011L12.0133 15.1761L12.1996 15.1308L12.2927 15.0402L12.6186 14.9495L12.7118 14.8589L12.898 14.8136L13.1774 14.6324L13.4568 14.5418L13.5499 14.4512L13.969 14.27L14.0621 14.1794L14.3415 14.0888L14.5743 13.9076L15.2727 13.5452L17.0421 12.3673L17.5543 11.9143L17.8337 11.7331V11.5972L17.4612 11.1442L16.8559 10.5553L16.1109 10.0116L15.133 9.5133H15.0399L14.8071 9.3774L14.5277 9.28679H14.388L14.0621 9.15089L13.5965 9.10559L13.5499 9.06028H13.1774L13.1308 9.01498H12.898L12.8514 8.96968H11.8271L11.7805 9.01498L11.1286 9.06028L11.082 9.10559L10.4767 9.19619L10.337 9.28679H10.1973L9.91796 9.3774L9.59202 9.55861H9.49889ZM16.6696 7.52002L16.1109 7.2482L15.8315 7.2029L15.4124 7.02169L14.8071 6.93109L14.6208 6.84049L14.0621 6.79518L14.0155 6.74988H13.5965L13.5499 6.70458H13.0843L13.0377 6.65928H12.2927L12.2461 6.70458L11.3149 6.74988L11.2683 6.79518L10.8027 6.84049L10.4302 6.97639H10.2439L9.40576 7.2482L9.07982 7.42941H8.9867L8.05543 7.92773L7.2173 8.56196L6.47228 9.28679L5.91353 10.0116L5.63415 10.5553L5.49446 10.7365L5.40133 11.0536L5.3082 11.1442L5.26164 11.416L5.07539 11.8237L5.02882 12.1861L4.88914 12.5485V12.8657L4.84257 12.911V14.4059L4.88914 14.4512V14.7683L4.9357 14.8136L4.98226 15.1761L5.02882 14.27L5.16851 13.8623L5.21508 13.4546L5.40133 13.0469L5.49446 12.6844L5.58758 12.5938L5.77384 12.1408L6.33259 11.2801L6.7051 10.8271L7.63636 9.92102L8.102 9.55861L8.75388 9.15089L9.07982 9.01498L9.17295 8.92438L9.49889 8.83377L9.73171 8.69787L10.0111 8.60726H10.1508L10.2439 8.51666H10.4302L10.4767 8.47136L10.8958 8.42606L10.9424 8.38075H11.2217L11.408 8.29015H11.8736L11.9202 8.24485H12.8514L12.898 8.29015H13.3636L13.5499 8.38075L14.1086 8.42606L14.1552 8.47136H14.2949L14.9933 8.69787L15.3193 8.87908L15.5055 8.92438L15.5987 9.01498L15.7384 8.87908L15.878 8.60726L16.0177 8.47136L16.0643 8.33545L16.6696 7.52002ZM21 3.03512L20.3481 2.44619L19.6497 1.94787L18.9047 1.49485L17.0887 2.26498L17.0421 2.21968L17.1818 2.08377L17.8803 1.58545L18.439 1.26834L17.9734 1.04183L17.8803 0.951224H17.7871L17.2284 0.679412L16.949 0.63411L16.8093 0.543506L16.5299 0.452902H16.3902L16.3437 0.4076H16.204L16.0177 0.316996L15.6452 0.271694L15.5987 0.226392H15.3659L15.3193 0.18109H15.0865L14.8537 0.0904861H14.4812V0.271694L14.3415 0.543506L14.2949 0.86062L14.1086 1.26834L14.0621 1.58545L13.969 1.67606L13.9224 1.99317L13.8293 2.12908L13.7827 2.08377V1.85726L13.8293 1.81196V1.35894L13.8758 1.31364V0.951224L13.9224 0.905922V0.588808L14.0155 0.316996V0.0451841H13.8758L13.8293 -0.000117938H11.4545L11.408 0.0451841L10.4302 0.0904861L10.1973 0.18109L9.40576 0.271694L9.3592 0.316996H9.21951L9.07982 0.4076H8.89357L8.84701 0.452902L8.56763 0.498204L8.52106 0.63411L8.61419 0.905922L8.66075 1.35894L8.75388 1.58545V1.81196L8.80044 1.85726V2.08377L8.84701 2.12908L8.80044 2.21968L8.61419 1.94787L8.4745 1.40424L8.38137 1.31364L8.14856 0.63411L7.5898 0.815318L7.26386 0.996526H7.17073L7.12417 1.04183L7.45011 1.67606V1.81196L7.54324 1.94787L7.72949 2.53679L8.00887 3.12572L7.96231 3.26163L7.40355 2.44619L7.35698 2.31028L7.03104 1.90257L6.93792 1.67606L6.65854 1.26834L6.37916 1.44955L6.05322 1.58545L5.49446 1.94787L4.051 3.08042L3.21286 3.89586L2.2816 5.02841L1.72284 5.84384L1.67628 5.97975L1.30377 6.52337L1.21064 6.79518L1.07095 6.97639V7.067L1.25721 7.2029L1.81596 7.42941L2.32816 7.74653L2.60754 7.83713L2.98004 8.10894L2.84035 8.15424L2.2816 7.97304L2.14191 7.88243L1.62971 7.79183L1.53659 7.70122H1.3969L0.977827 7.56532L0.884701 7.47471L0.605322 8.10894L0.558758 8.42606L0.5 8.49988L0.465632 8.69787L0.372506 8.92438L0.325942 9.28679L0.232816 9.468L0.186253 9.96632H0.372506L0.558758 10.0569H0.791574L0.838138 10.1022H1.11752L1.3969 10.1928H1.62971L2.18847 10.374L2.14191 10.4193H0.0931264V10.5553L0.0465632 10.6006V11.0083L0 11.0536V12.6391L0.0465632 12.6844V13.1375L0.0931264 13.1828V13.4999L0.13969 13.5452V13.9529L0.186253 13.9982V14.3153L0.232816 14.3606V14.5871L0.325942 14.8136V15.0402L0.372506 15.0855L0.465632 15.8103L0.558758 15.9915L0.698448 16.8975L0.791574 17.0787V17.3053L0.838138 17.3506V17.5771L0.884701 17.6224V17.8942L0.931264 17.9395V18.2113L0.977827 18.2566V18.5737L1.02439 18.619V20.1593L0.977827 20.2046V20.567L0.884701 20.7935V21.02L0.838138 21.0653L0.791574 21.4277L0.698448 21.5636L0.558758 22.1073L0.465632 22.1979V22.2885L0.325942 22.515L0.465632 22.4697L0.977827 22.1073L1.25721 21.8355H1.30377V21.7902L1.86253 21.2465L2.23503 20.7482L2.2816 20.6123L2.51441 20.2952L2.60754 20.0234L2.70067 19.9328V19.8422L2.84035 19.5704V19.4344L2.93348 19.3438V19.2079L3.02661 19.0267V18.8455L3.21286 18.3019L3.25942 17.8036L3.39911 17.4412L3.44568 17.0787L3.63193 16.5351L3.72506 16.3992V16.3086L4.14412 15.7197L4.09756 15.1761L4.051 15.1308V14.723L4.00443 14.6777V14.4059L3.95787 14.3606V13.4546L4.00443 13.4093V13.0469L4.051 13.0016V12.6844L4.09756 12.6391L4.14412 12.0955L4.19069 12.0502V11.9143L4.28381 11.7784L4.33038 11.4613L4.51663 11.0989L4.60976 10.7365L4.70288 10.6459L4.74945 10.4646L5.02882 9.96632L5.49446 9.28679L6.51885 8.19955L7.40355 7.47471L7.68293 7.33881L7.96231 7.1123L8.75388 6.70458H8.84701L9.03326 6.56867L9.26608 6.52337L9.49889 6.38747L10.1508 6.25156L10.2905 6.16096H10.4767L10.7561 6.07035H10.9889L11.2217 5.97975H11.5011L11.5477 5.93445H13.6896L13.7361 5.97975H14.0621L14.2949 6.07035L15.0399 6.16096L16.3902 6.61398L16.9956 5.66263L17.3215 5.34552V5.30022L18.439 4.25827L18.9978 3.94116L19.3703 3.66935L20.0222 3.35223L21 3.03512Z"
+            fill-rule="currentColor"
+            clip-rule="evenodd"
+            fill="currentColor" />
+        </svg>
+      </figure>
+    </a>
 
-      <ul class="nav-list">
-        <li><a href="#featured-artists" class="nav-link">Featured Artists</a></li>
-        <li><a href="#artist-program" class="nav-link">Join the Team</a></li>
-        <li><a href="mailto:contact@voiceofachilles.com" class="nav-link">Contact</a></li>
-      </ul>
-
-      <button id="nav-btn">Menu</button>
-    </nav>
-
-    <div class="nav-modal">
-      <ul class="modal-list">
-        <li><a href="#featured-artists" class="modal-link">Featured Artists</a></li>
-        <li><a href="#artist-program" class="modal-link">Join the Team</a></li>
-        <li><a href="mailto:contact@voiceofachilles.com" class="modal-link">Contact</a></li>
-      </ul>
-    </div>
-  </header>
-
-  <main>
+    <ul class="nav-list">
+      <li><a href="#" class="nav-link artist-nav-link">ARTISTS</a></li>
+      <div class="nav-line"></div>
+      <li><a href="#" class="nav-link">GALLERY</a></li>
+      <div class="nav-line"></div>
+      <li><a href="#" class="nav-link exp-nav-link">EXPERIENCE</a></li>
+      <div class="nav-line"></div>
+      <li><a href="#" class="nav-link">CONTACT</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
+  <div id="achilles-section">
     <section id="home">
-      <div class="hands-overlay"></div>
-
       <div class="track-container">
-        
         <div class="gallery-track">
           <div class="gallery-item">
-            <a href="jdiaz.html">
-              <img src="home-tattoos/jdiaz-dragon.webp" alt="dragon full color tattoo by Jdiaz" loading="eager">
-              
-              <p class="by-artist">Jdiaz</p>
-            </a>
+            <img
+              src="home-tattoos/jdiaz-dragon.webp"
+              alt="dragon full color tattoo by Jdiaz"
+              loading="eager" />
           </div>
-          
+
           <div class="gallery-item">
-            <a href="jeju.html">
-              <img src="home-tattoos/jeju-demon-slayer.webp" alt="Demon slayer tattoo by Jeju" loading="eager">
-              
-              <p class="by-artist">Jeju</p>
-            </a>
+            <img
+              src="home-tattoos/jeju-demon-slayer.webp"
+              alt="Demon slayer tattoo by Jeju"
+              loading="eager" />
           </div>
-          
+
           <div class="gallery-item">
-            <a href="randy.html">
-              <img src="home-tattoos/randy-koy-fish.webp" alt="koy fish tattoo by Randy" loading="eager">
-              
-              <p class="by-artist">Randy</p>
-            </a>
+            <img
+              src="home-tattoos/randy-koy-fish.webp"
+              alt="koy fish tattoo by Randy"
+              loading="eager" />
           </div>
-          
+
           <div class="gallery-item">
-            <a href="magicinkz.html">
-              <img src="home-tattoos/maginkz-tiger-eyes.webp" alt="tiger face tattoo by magic inkz" loading="eager">
-              
-              <p class="by-artist">Magicinkz</p>
-            </a>
+            <img
+              src="home-tattoos/maginkz-tiger-eyes.webp"
+              alt="tiger face tattoo by magic inkz"
+              loading="eager" />
           </div>
-          
+
           <div class="gallery-item">
-            <a href="sarai.html">
-              <img src="home-tattoos/sarai-blk-red-flower.webp" alt="flower tattoo by Sarai" loading="eager">
-              
-              <p class="by-artist">Sarai</p>
-            </a>
+            <img
+              src="home-tattoos/sarai-blk-red-flower.webp"
+              alt="flower tattoo by Sarai"
+              loading="eager" />
           </div>
-          
+
           <div class="gallery-item">
-            <a href="david-lay.html">
-              <img src="home-tattoos/david-lay-sleeve.webp" alt="sleeve by David Lay" loading="eager">
-              
-              <p class="by-artist">David Lay</p>
-            </a>
+            <img
+              src="home-tattoos/david-lay-sleeve.webp"
+              alt="sleeve by David Lay"
+              loading="eager" />
           </div>
-          
+
           <div class="gallery-item">
-            <a href="daniela.html">
-              <img src="home-tattoos/daniela-zoro.webp" alt="zoro from One Piece by Daniela" loading="eager">
-              
-              <p class="by-artist">Daniela</p>
-            </a>
-          </div>  
-          
+            <img
+              src="home-tattoos/daniela-zoro.webp"
+              alt="zoro from One Piece by Daniela"
+              loading="eager" />
+          </div>
           <!-- DUPLICATE -->
           <div class="gallery-item">
-            <a href="jdiaz.html">
-              <img src="home-tattoos/jdiaz-dragon.webp" alt="dragon full color tattoo by Jdiaz" loading="eager">
-              
-              <p class="by-artist">Jdiaz</p>
-            </a>
+            <img
+              src="home-tattoos/jdiaz-dragon.webp"
+              alt="dragon full color tattoo by Jdiaz"
+              loading="eager" />
           </div>
-          
-          <div class="gallery-item">
-            <a href="jeju.html">
-              <img src="home-tattoos/jeju-demon-slayer.webp" alt="Demon slayer tattoo by Jeju" loading="eager">
-              
-              <p class="by-artist">Jeju</p>
-            </a>
-          </div>
-          
-          <div class="gallery-item">
-            <a href="randy.html">
-              <img src="home-tattoos/randy-koy-fish.webp" alt="koy fish tattoo by Randy" loading="eager">
-              
-              <p class="by-artist">Randy</p>
-            </a>
-          </div>
-          
-          <div class="gallery-item">
-            <a href="magicinkz.html">
-              <img src="home-tattoos/maginkz-tiger-eyes.webp" alt="tiger face tattoo by magic inkz" loading="eager">
-              
-              <p class="by-artist">Magicinkz</p>
-              
-            </a>
-          </div>
-          
-          <div class="gallery-item">
-            <a href="sarai.html">
-              <img src="home-tattoos/sarai-blk-red-flower.webp" alt="flower tattoo by Sarai" loading="eager">
-              
-              <p class="by-artist">Sarai</p>
-            </a>
-          </div>
-          
-          <div class="gallery-item">
-            <a href="david-lay.html">
-              <img src="home-tattoos/david-lay-sleeve.webp" alt="sleeve by David Lay" loading="eager">
-              
-              <p class="by-artist">David Lay</p>
-            </a>
-          </div>
-          
-          <div class="gallery-item">
-            <a href="daniela.html">
-              <img src="home-tattoos/daniela-zoro.webp" alt="zoro from One Piece by Daniela" loading="eager">
-              
-              <p class="by-artist">Daniela</p>
-            </a>
-          </div>        
-        </div>
 
-        <div class="hero-text-container">
-          <h1 class="hero-text">A Tattoo Studio Built Around Your Vision.</h1>
+          <div class="gallery-item">
+            <img
+              src="home-tattoos/jeju-demon-slayer.webp"
+              alt="Demon slayer tattoo by Jeju"
+              loading="eager" />
+          </div>
 
-          <div class="CTA-container">
-            <p class="cta-text">Explore a curated group of tattoo artists, each known for their style, craft, and consistency.</p>
+          <div class="gallery-item">
+            <img
+              src="home-tattoos/randy-koy-fish.webp"
+              alt="koy fish tattoo by Randy"
+              loading="eager" />
+          </div>
 
-            <div class="home-btn-container">
-              <a href="#featured-artists" class="main-CTA CTA-btn">
-                <div class="btn-circle"></div>
-                Featured Artists
-              </a>
-              
-              <a href="mailto:contact@voiceofachilles.com" class="secondary-CTA CTA-btn">
-                <div class="btn-circle"></div>
-                Join the Team
-              </a>
-            </div>
+          <div class="gallery-item">
+            <img
+              src="home-tattoos/maginkz-tiger-eyes.webp"
+              alt="tiger face tattoo by magic inkz"
+              loading="eager" />
+          </div>
+
+          <div class="gallery-item">
+            <img
+              src="home-tattoos/sarai-blk-red-flower.webp"
+              alt="flower tattoo by Sarai"
+              loading="eager" />
+          </div>
+
+          <div class="gallery-item">
+            <img
+              src="home-tattoos/david-lay-sleeve.webp"
+              alt="sleeve by David Lay"
+              loading="eager" />
+          </div>
+
+          <div class="gallery-item">
+            <img
+              src="home-tattoos/daniela-zoro.webp"
+              alt="zoro from One Piece by Daniela"
+              loading="eager" />
           </div>
         </div>
       </div>
 
-      <section id="featured-artists">
-        <div class="container">
-          <div class="row featured-artists-row">
-            <h2 class="heading">Featured Artists</h2>
-            <p class="sub-heading">
-              Each artist featured has been carefully chosen for their style, experience, and commitment to quality.
-            </p>
+      <div class="hero-text-container">
+        <h1 class="web-title">A Tattoo Studio Built Around Your Vision.</h1>
 
-            <div class="featured-artists-wrapper">
-              <!-- Artist (JEJU) -->
-              <div class="artist-box">
-                <div class="artist-left-section">
+        <div class="hero-right-container">
+          <p class="hero-text">
+            Custom tattoos by award-winning artists in Rockville, Maryland.
+            Built around your vision and created to last a lifetime.
+          </p>
 
-                  <div class="artist-image-name">
-                    <figure class="artist-img-wrapper">
-                      <img src="artists/jeju-artist-img.webp" alt="photo of Jeju, tattoo artist">
-                    </figure>
-                    
-                    <div class="name-container">
-                      <p class="artist-name">Jeju</p>
-                      <p class="location">Rockville, MD</p>
-                    </div>
-                  </div>
+          <div class="hero-CTA-container">
+            <a href="#" class="CTA-btns">
+              <figure class="CTA-icon-wrapper">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="CTA-icon">
+                  <path
+                    d="M18.7171 3.51498L20.4851 5.28298C20.9737 5.77098 21.2181 6.35998 21.2181 7.04998C21.2181 7.74065 20.9737 8.32998 20.4851 8.81798L17.6571 11.646C17.1691 12.1346 16.5801 12.379 15.8901 12.379C15.4934 12.379 15.1304 12.2983 14.8011 12.137C14.6911 12.4103 14.5234 12.6596 14.2981 12.885L11.4691 15.712C10.8731 16.308 10.2774 16.569 9.68206 16.495C9.4854 16.9243 9.13973 17.2006 8.64506 17.324C8.30973 17.4073 7.99973 17.398 7.71506 17.296C7.67973 17.3646 7.63473 17.426 7.58006 17.48L5.81206 19.248C5.74206 19.3186 5.66106 19.373 5.56906 19.411C5.47706 19.449 5.3814 19.468 5.28206 19.468C5.18273 19.468 5.08706 19.449 4.99506 19.411C4.90306 19.373 4.82206 19.3186 4.75206 19.248C4.71673 19.2133 4.6854 19.1756 4.65806 19.135C4.63073 19.0943 4.60773 19.051 4.58906 19.005C4.5704 18.959 4.55606 18.912 4.54606 18.864C4.53606 18.816 4.5314 18.7673 4.53206 18.718C4.53206 18.6686 4.53673 18.62 4.54606 18.572C4.55606 18.5233 4.5704 18.4763 4.58906 18.431C4.60773 18.3856 4.63073 18.3423 4.65806 18.301C4.6854 18.2603 4.71673 18.2226 4.75206 18.188L6.52006 16.42C6.57406 16.3653 6.6354 16.3203 6.70406 16.285C6.60206 16.001 6.59273 15.691 6.67606 15.355C6.7994 14.8603 7.07573 14.5146 7.50506 14.318C7.43106 13.7226 7.69206 13.127 8.28806 12.531L11.1161 9.70198C11.3407 9.47665 11.5897 9.30898 11.8631 9.19898C11.7017 8.86965 11.6211 8.50698 11.6211 8.11098C11.6211 7.42032 11.8654 6.83098 12.3541 6.34298L15.1821 3.51498C15.6701 3.02632 16.2594 2.78198 16.9501 2.78198C17.6401 2.78198 18.2291 3.02632 18.7171 3.51498ZM3.26006 20H3.25006C3.20073 20 3.15206 20.0047 3.10406 20.014C3.0554 20.024 3.0084 20.0383 2.96306 20.057C2.91773 20.0756 2.8744 20.0986 2.83306 20.126C2.79173 20.1533 2.75406 20.1846 2.72006 20.22C2.68473 20.2546 2.6534 20.2923 2.62606 20.333C2.59873 20.3736 2.57573 20.417 2.55706 20.463C2.5384 20.509 2.52406 20.556 2.51406 20.604C2.50406 20.652 2.4994 20.7006 2.50006 20.75C2.50006 20.7993 2.50473 20.848 2.51406 20.896C2.52406 20.9446 2.5384 20.9916 2.55706 21.037C2.57573 21.0823 2.59873 21.1256 2.62606 21.167C2.6534 21.2076 2.68473 21.2453 2.72006 21.28C2.75473 21.3153 2.7924 21.3466 2.83306 21.374C2.87373 21.4013 2.91706 21.4243 2.96306 21.443C3.00906 21.4617 3.05606 21.476 3.10406 21.486C3.15206 21.496 3.20073 21.5007 3.25006 21.5H3.26006C3.3094 21.5 3.35806 21.4953 3.40606 21.486C3.45473 21.476 3.50173 21.4617 3.54706 21.443C3.5924 21.4243 3.63573 21.4013 3.67706 21.374C3.7184 21.3466 3.75606 21.3153 3.79006 21.28C3.8254 21.2453 3.85673 21.2076 3.88406 21.167C3.9114 21.1263 3.9344 21.083 3.95306 21.037C3.97173 20.991 3.98606 20.944 3.99606 20.896C4.00606 20.848 4.01073 20.7993 4.01006 20.75C4.0094 20.7006 4.00473 20.652 3.99606 20.604C3.98606 20.5553 3.97173 20.5083 3.95306 20.463C3.9344 20.4176 3.9114 20.3743 3.88406 20.333C3.85673 20.2923 3.8254 20.2546 3.79006 20.22C3.7554 20.1846 3.71773 20.1533 3.67706 20.126C3.6364 20.0986 3.59306 20.0756 3.54706 20.057C3.50106 20.0383 3.45406 20.024 3.40606 20.014C3.35806 20.004 3.3094 19.9993 3.26006 20Z"
+                    fill-rule="currentColor"
+                    clip-rule="currentColor"
+                    fill="currentColor" />
+                </svg>
+              </figure>
 
-                  <p class="artist-bio">Black & grey and color realism tattoos designed with precision.</p>
-                </div>
+              <span class="CTA-text">Book a free consultation</span>
+            </a>
 
-                <div class="artist-bottom-section"> 
-                  <p class="style-tag">[black / grey realism] [color realism]</p>
+            <a href="#" class="CTA-btns">
+              <figure class="CTA-icon-wrapper alt-CTA-icon-wrapper">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="CTA-icon alt-CTA-icon">
+                  <path
+                    d="M12 12C10.8065 12 9.66193 11.5259 8.81802 10.682C7.9741 9.83807 7.5 8.69347 7.5 7.5C7.5 6.30653 7.9741 5.16193 8.81802 4.31802C9.66193 3.47411 10.8065 3 12 3C13.1935 3 14.3381 3.47411 15.182 4.31802C16.0259 5.16193 16.5 6.30653 16.5 7.5C16.5 8.69347 16.0259 9.83807 15.182 10.682C14.3381 11.5259 13.1935 12 12 12ZM9 7.5C9 8.29565 9.31607 9.05871 9.87868 9.62132C10.4413 10.1839 11.2044 10.5 12 10.5C12.7956 10.5 13.5587 10.1839 14.1213 9.62132C14.6839 9.05871 15 8.29565 15 7.5C15 6.70435 14.6839 5.94129 14.1213 5.37868C13.5587 4.81607 12.7956 4.5 12 4.5C11.2044 4.5 10.4413 4.81607 9.87868 5.37868C9.31607 5.94129 9 6.70435 9 7.5ZM3 19.5C3 21 4.5 21 4.5 21H19.5C19.5 21 21 21 21 19.5C21 18 19.5 13.5 12 13.5C4.5 13.5 3 18 3 19.5ZM4.5 19.494C4.5015 19.125 4.731 18.015 5.748 16.998C6.726 16.02 8.5665 15 12 15C15.4335 15 17.274 16.02 18.252 16.998C19.269 18.015 19.497 19.125 19.5 19.494H4.5Z"
+                    fill="currentColor" />
+                </svg>
+              </figure>
 
-                  <a href="jeju.html" class="CTA-btn main-CTA">
-                    <div class="btn-circle"></div>
-                    View Artist
-                  </a>
-                </div>
-
-                <div class="card-showcase-container">
-                  <figure class="card-img-wrapper">
-                    <img src="jeju-tattoos/jeju-peach.webp" alt="peach colored tattoo by Jeju">
-                  </figure>
-
-                  <figure class="card-img-wrapper">
-                    <img src="jeju-tattoos/jeju-lion-witch.webp" alt="flowers tattoo by Jeju">
-                  </figure>
-                </div>
-              </div>
-
-              <!-- Artist JEJU -->
-
-              <!-- Artist Jdiaz -->
-              <div class="artist-box">
-                <div class="artist-left-section">
-
-                  <div class="artist-image-name">
-                    <figure class="artist-img-wrapper">
-                      <img src="artists/jdiaz-artist-img.webp" alt="photo of Jdiaz, tattoo artist">
-                    </figure>
-                    
-                    <div class="name-container">
-                      <p class="artist-name">Jdiaz</p>
-                      <p class="location">Rockville, MD</p>
-                    </div>
-                  </div>
-
-                  <p class="artist-bio">Black & grey and color realism tattoos for full body projects.</p>
-                </div>
-
-                <div class="artist-bottom-section"> 
-                  <p class="style-tag">[black / grey realism] [color realism]</p>
-
-                  <a href="jdiaz.html" class="CTA-btn main-CTA">
-                    <div class="btn-circle"></div>
-                    View Artist
-                  </a>
-                </div>
-
-                <div class="card-showcase-container">
-                  <figure class="card-img-wrapper">
-                    <img src="jdiaz-tattoos/jdiaz-dragon.webp" alt="dragon full color tattoo by Jdiaz">
-                  </figure>
-                  
-                  <figure class="card-img-wrapper">
-                    <img src="jdiaz-tattoos/jdiaz-full-leg.webp" alt="full leg colored tattoo by Jdiaz">
-                  </figure>
-                </div>
-              </div>
-              <!-- Artist Jdiaz -->
-
-              <!-- Artist Randy -->
-              <div class="artist-box">
-                <div class="artist-left-section">
-
-                  <div class="artist-image-name">
-                    <figure class="artist-img-wrapper">
-                      <img src="artists/randy-artist-img.webp" alt="photo of Randy, tattoo artist">
-                    </figure>
-                    
-                    <div class="name-container">
-                      <p class="artist-name">Randy</p>
-                      <p class="location">Rockville, MD</p>
-                    </div>
-                  </div>
-
-                  <p class="artist-bio">Traditional / fine line made for long-lasting results.</p>
-                </div>
-
-                <div class="artist-bottom-section"> 
-                  <p class="style-tag">[black / grey realism] [color realism]</p>
-
-                  <a href="randy.html" class="CTA-btn main-CTA">
-                    <div class="btn-circle"></div>
-                    View Artist
-                  </a>
-                </div>
-
-                <div class="card-showcase-container">
-                  <figure class="card-img-wrapper">
-                    <img src="randy-tattoos/randy-koy-fish.webp" alt="koy fish tattoo by Randy">
-                  </figure>
-                  
-                  <figure class="card-img-wrapper">
-                    <img src="randy-tattoos/randy-whale.webp" alt="Whale and wave tattoo by Randy.">
-                  </figure>
-                </div>
-              </div>
-              <!-- Artist Randy -->
-
-              <!-- Artist Magicinkz -->
-              <div class="artist-box">
-                <div class="artist-left-section">
-
-                  <div class="artist-image-name">
-                    <figure class="artist-img-wrapper">
-                      <img src="artists/magicinkz-artist-img.webp" alt="photo of Randy, tattoo artist">
-                    </figure>
-                    
-                    <div class="name-container">
-                      <p class="artist-name">Magicinkz</p>
-                      <p class="location">Rockville, MD</p>
-                    </div>
-                  </div>
-
-                  <p class="artist-bio">Traditional / fine line made for long-lasting results.</p>
-                </div>
-
-                <div class="artist-bottom-section"> 
-                  <p class="style-tag">[black / grey realism] [color realism]</p>
-
-                  <a href="magicinkz.html" class="CTA-btn main-CTA">
-                    <div class="btn-circle"></div>
-                    View Artist
-                  </a>
-                </div>
-
-                <div class="card-showcase-container">
-                  <figure class="card-img-wrapper">
-                    <img src="magicinkz-tattoos/maginkz-tiger-eyes.webp" alt="Tiger eye tattoo by Magic inkz">
-                  </figure>
-                  
-                  <figure class="card-img-wrapper">
-                    <img src="magicinkz-tattoos/maginkz-jesus.webp" alt="Jesus tattoo by Magic Inkz">
-                  </figure>
-                </div>
-              </div>
-              <!-- Artist Magicinkz -->
-
-              <!-- Artist Sarai -->
-              <div class="artist-box">
-                <div class="artist-left-section">
-
-                  <div class="artist-image-name">
-                    <figure class="artist-img-wrapper">
-                      <img src="artists/sarai-artist-img.webp" alt="photo of Sarai, tattoo artist">
-                    </figure>
-                    
-                    <div class="name-container">
-                      <p class="artist-name">Sarai</p>
-                      <p class="location">Rockville, MD</p>
-                    </div>
-                  </div>
-
-                  <p class="artist-bio">Fine line & black/grey realism tattoos with softness and detail.</p>
-                </div>
-
-                <div class="artist-bottom-section"> 
-                  <p class="style-tag">[black / grey realism] [color realism]</p>
-
-                  <a href="sarai.html" class="CTA-btn main-CTA">
-                    <div class="btn-circle"></div>
-                    View Artist
-                  </a>
-                </div>
-
-                <div class="card-showcase-container">
-                  <figure class="card-img-wrapper">
-                    <img src="sarai-tattoos/sarai-jesus-lion-tattoo.webp" alt="Tiger eye tattoo by Magic inkz">
-                  </figure>
-                  
-                  <figure class="card-img-wrapper">
-                    <img src="sarai-tattoos/sarai-flower-tattoo.webp" alt="Jesus tattoo by Magic Inkz">
-                  </figure>
-                </div>
-              </div>
-              <!-- Artist Sarai -->
-
-              <!-- Artist David Lay -->
-              <div class="artist-box">
-                <div class="artist-left-section">
-
-                  <div class="artist-image-name">
-                    <figure class="artist-img-wrapper">
-                      <img src="artists/David-Lay-Artist.webp" alt="photo of Sarai, tattoo artist">
-                    </figure>
-                    
-                    <div class="name-container">
-                      <p class="artist-name">David Lay</p>
-                      <p class="location">Rockville, MD</p>
-                    </div>
-                  </div>
-
-                  <p class="artist-bio">Traditional / fine line made for long-lasting results.</p>
-                </div>
-
-                <div class="artist-bottom-section"> 
-                  <p class="style-tag">[black / grey realism] [color realism]</p>
-
-                  <a href="david-lay.html" class="CTA-btn main-CTA">
-                    <div class="btn-circle"></div>
-                    View Artist
-                  </a>
-                </div>
-
-                <div class="card-showcase-container">
-                  <figure class="card-img-wrapper">
-                    <img src="david-lay-tattoos/david-lay-skelelon.webp" alt="Geometric Tattoo by David Lay">
-                  </figure>
-                  
-                  <figure class="card-img-wrapper">
-                    <img src="david-lay-tattoos/david-lay-sleeve.webp" alt="Sleeve by David Lay">
-                  </figure>
-                </div>
-              </div>
-              <!-- Artist David  Lay -->
-
-              <!-- Artist Daniela -->
-              <div class="artist-box">
-                <div class="artist-left-section">
-
-                  <div class="artist-image-name">
-                    <figure class="artist-img-wrapper">
-                      <img src="artists/Daniela-artist.webp" alt="photo of Sarai, tattoo artist">
-                    </figure>
-                    
-                    <div class="name-container">
-                      <p class="artist-name">Daniela</p>
-                      <p class="location">Rockville, MD</p>
-                    </div>
-                  </div>
-
-                  <p class="artist-bio">Traditional / fine line made for long-lasting results.</p>
-                </div>
-
-                <div class="artist-bottom-section"> 
-                  <p class="style-tag">[black / grey realism] [color realism]</p>
-
-                  <a href="daniela.html" class="CTA-btn main-CTA">
-                    <div class="btn-circle"></div>
-                    View Artist
-                  </a>
-                </div>
-
-                <div class="card-showcase-container">
-                  <figure class="card-img-wrapper">
-                    <img src="daniela-tattoos/daniela-zoro.webp" alt="Zoro Tattoo by Daniela">
-                  </figure>
-                  
-                  <figure class="card-img-wrapper">
-                    <img src="daniela-tattoos/daniela-eye.webp" alt="Eye tattoo by Daniela">
-                  </figure>
-                </div>
-              </div>
-            </div>
+              <span class="CTA-text alt-CTA-text">Explore artists</span>
+            </a>
           </div>
         </div>
-      </section>
-
-      <section id="the-platform">
-        <div class="container platform-container">
-          <div class="row">
-            <h2 class="heading platform-heading">A more intentional way to find your artist.</h2>
-
-            <div class="platform-card-container">
-              <div class="card-box">
-                <h3 class="card-title">Explore the roster</h3>
-
-                <p class="card-info">
-                  Browse a curated group of artists with distinct styles and specialties.
-                </p>
-
-                <p class="card-number">01</p>
-              </div>
-
-              <div class="card-box">
-                <h3 class="card-title">Find the right fit</h3>
-
-                <p class="card-info">
-                  Compare artistic direction, strengths, and visual identity.
-                </p>
-
-                <p class="card-number">02</p>
-              </div>
-
-              <div class="card-box">
-                <h3 class="card-title">Move forward with confidence</h3>
-
-                <p class="card-info">
-                  Submit your project and connect with the right artist.
-                </p>
-
-                <p class="card-number">03</p>
-              </div>
-            </div>
-
-            <p class="why-platform">This platform is designed to match clients with artists whose style and approach align from the beginning.</p>
-          </div>
-        </div>
-      </section>
-
-      <div class="hands-container">
-        <img src="assets/Adam-hand.webp" alt="Adam's hand from birth of creation" class="adam-hand">
-        
-        <img src="assets/God-hand.webp" alt="God's hand from birth of creation" class="god-hand">
       </div>
-
-      <section id="built-for">
-        <div class="container">
-          <div class="row built-row">
-            <div class="built-for-row">
-              <h2 class="heading">Built For <span class="dark-highlight">Clients.</span></h2>
-              
-              <div class="client-point-wrapper">
-                <div class="client-point-box">
-                  <p class="point-title">Curated artists, not endless listings</p>
-                  
-                  <p class="point-info">
-                    Instead of scrolling through hundreds of profiles with no clear direction, you’re presented with a refined selection of artists whose work has already been evaluated for quality, consistency, and creative identity. Every profile you see is there for a reason.
-                  </p>
-                </div>
-                
-                <div class="client-point-box">
-                  <p class="point-title">Better alignment from the start</p>
-                  
-                  <p class="point-info">
-                    Each artist is selected not just for skill, but for a clear and recognizable style. This makes it easier to find someone whose approach naturally fits your idea—reducing guesswork and avoiding mismatched expectations.
-                  </p>
-                </div>
-                
-                <div class="client-point-box">
-                  <p class="point-title">Quality-first experience</p>
-                  
-                  <p class="point-info">
-                    From the first interaction to the final piece, the focus is on delivering a high-level result. The platform prioritizes artists who care about execution, detail, and the overall experience—not just volume.
-                  </p>
-                </div>
-                
-                <div class="client-point-box">
-                  <p class="point-title">Clearer path to booking</p>
-                  
-                  <p class="point-info">
-                    Rather than reaching out blindly, the process is designed to help you move forward with intention. You understand the artist’s strengths, their type of work, and how they approach projects before you even inquire.
-                  </p>
-                </div>
-
-                <a href="#featured-artists" class="CTA-btn main-CTA">
-                    <div class="btn-circle"></div>
-                    Find your artist
-                </a>
-              </div>
-            </div>
-
-            <div id="artist-program"></div>
-
-            <!-- Built for Artists -->
-
-            <div class="built-for-row">
-              <h2 class="heading built-for-heading">For Artists.</h2>
-
-              <div class="artist-container"> 
-                <div class="artist-points-container">
-                  <h3>What <span class="dark-highlight">Selected Artists</span> Receive.</h3>
-                  <div class="client-point-wrapper">
-                    <div class="client-point-box">
-                      <p class="point-title">A dedicated artist profile</p>
-                      
-                      <p class="point-info">
-                        A personalized page designed to present your work, style, and approach in a way that feels cohesive and intentional.
-                      </p>
-                    </div>
-                    
-                    <div class="client-point-box">
-                      <p class="point-title">Positioning within a curated roster</p>
-                      
-                      <p class="point-info">
-                        Your work is shown alongside other high-level artists, creating a stronger context and elevating how it is perceived.
-                      </p>
-                    </div>
-                    
-                    <div class="client-point-box">
-                      <p class="point-title">Aligned client inquiries</p>
-                      
-                      <p class="point-info">
-                        Clients come through with a clearer understanding of your style and direction, leading to better-fit projects.
-                      </p>
-                    </div>
-                    
-                    <div class="client-point-box">
-                      <p class="point-title">A more intentional presentation of your work</p>
-                      
-                      <p class="point-info">
-                        Less noise, more focus. Your work is not buried. It is given space to be understood.
-                      </p>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="artists-line"></div>
-
-                <!-- Second part of artists section -->
-
-                <div class="artist-points-container">
-                  <h3>The <span class="dark-highlight">Standard.</span></h3>
-                  <div class="client-point-wrapper">
-                    <div class="client-point-box">
-                      <p class="point-title">A clear point of view</p>
-                      
-                      <p class="point-info">
-                        Work that feels recognizable, not interchangeable. A style that is developed, not borrowed.
-                      </p>
-                    </div>
-                    
-                    <div class="client-point-box">
-                      <p class="point-title">Professional approach</p>
-                      
-                      <p class="point-info">
-                        Clear communication, respect for the process, and an understanding of the client experience.
-                      </p>
-                    </div>
-                    
-                    <div class="client-point-box">
-                      <p class="point-title">Strong, consistent execution</p>
-                      
-                      <p class="point-info">
-                        Clean application, attention to detail, and a level of work that holds up across projects.
-                      </p>
-                    </div>
-                    
-                    <div class="client-point-box">
-                      <p class="point-title">Long-term mindset</p>
-                      
-                      <p class="point-info">
-                        Artists focused on building a body of work—not just completing sessions.
-                      </p>
-                    </div>
-
-                    <div class="client-point-box">
-                      <p class="join-team-text">Send us your Instagram profile (portfolio), years of experience, and location.</p>
-
-                    <a href="mailto:contact@voiceofachilles.com" class="CTA-btn main-CTA">
-                      <div class="btn-circle"></div>
-                      Join the team
-                    </a>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
     </section>
-
-    <footer>
-      <div class="footer-container">
-        <div class="row">
-          <ul class="footer-list">
-            <li><a href="#home" class="footer-link">Back to Top</a></li>
-
-            <li><a href="#featured-artists" class="footer-link">Featured Artists</a></li>
-
-            <li><a href="#artist-program" class="footer-link">For Artists</a></li>
-            
-            <li><a href="mailto:contact@voiceofachilles.com" class="footer-link">Contact</a></li>
-          </ul>
-
-          <img src="assets/voiceofachilles.svg" alt="" class="footer-company-name">
-
-          <div class="copyright-wrapper">
-            <p class="copyright">
-              Voice of Achilles - All Rights Reserved
-            </p>
-            <div class="policy-pages">
-              <a href="privacy-policy.html">Privacy Policy</a>
-              <a href="terms-of-service.html">Terms of Service</a>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </footer>
-  </main>
-
-
-</body>
-</html>
+    <figure class="achilles-img-wrapper">
+      <img
+        src="achilles-assets/Achilles-Statue.webp"
+        alt="broken statue of achilles"
+        class="achilles-statue-img" />
+    </figure>
+  </div>
+</main>
