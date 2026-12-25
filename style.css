@@ -363,13 +363,17 @@ body::before {
   height: 500px;
   padding: 8px;
   border-radius: 8px;
-  background-color: #efefefbb;
-  border: 1px solid #bbbbbb;
+  background-color: #ffffffbb;
   backdrop-filter: blur(10px);
+  transition: background-color 300ms ease 300ms;
 
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+}
+
+.artist-card:hover {
+  background-color: #fffffff4;
 }
 
 .artist-img-wrapper {
@@ -405,16 +409,49 @@ body::before {
   margin-top: 20px;
 }
 
+.artists-nav .swiper-button-prev:after,
+.artists-nav .swiper-button-next:after {
+  display: none;
+}
+
 .artists-nav .swiper-button-prev,
 .artists-nav .swiper-button-next {
   position: static;
   margin: 0;
-  width: 44px;
-  height: 44px;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #000000;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition:
+    opacity 0.35s ease,
+    background 0.25s ease,
+    transform 0.25s ease;
 }
-.artists-nav .swiper-button-prev:after,
-.artists-nav .swiper-button-next:after {
-  font-size: 14px;
+
+.artists-nav svg {
+  width: 20px;
+  height: 20px;
+}
+
+.artists-nav .swiper-button-prev:hover,
+.artists-nav .swiper-button-next:hover {
+  background: #ffffff;
+  transform: scale(1.06);
+  color: #000;
+}
+
+.artists-nav .swiper-button-disabled {
+  opacity: 0.2;
+  pointer-events: none;
+  transition:
+    background 0.25s ease,
+    transform 0.25s ease,
+    opacity 0.25s ease;
 }
 
 .artist-info {
@@ -450,5 +487,6 @@ body::before {
 
 .carousel-indicator {
   margin-top: 8px;
+  text-align: center;
 }
 /* ARTISTS */
