@@ -28,7 +28,7 @@ const processSwiper = new Swiper(".process-carousel", {
 });
 
 const gallerySwiper = new Swiper(".gallery-carousel", {
-  slidesPerView: 4.8,
+  slidesPerView: 5,
   spaceBetween: 20,
   loop: true,
   speed: 4000, // slow crossing = drift feel
